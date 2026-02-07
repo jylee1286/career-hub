@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerHub - Find Your Dream Job</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-content">
+      <div class="logo">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <rect x="6" y="12" width="24" height="18" rx="2" stroke="#4A7C59" stroke-width="2"/>
+          <path d="M14 12V9C14 7 15 6 17 6H19C21 6 22 7 22 9V12" stroke="#4A7C59" stroke-width="2"/>
+          <circle cx="18" cy="21" r="2" fill="#E67E22"/>
+        </svg>
+        <span>CareerHub</span>
+      </div>
+      <div class="nav-links">
+        <a href="#jobs">Find Jobs</a>
+        <a href="#companies">Companies</a>
+        <a href="#resources">Resources</a>
+        <button class="btn-post-job">Post a Job</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>
+          <span class="fade-in-up">Find Your Next</span>
+          <span class="fade-in-up">Career Move</span>
+        </h1>
+        <p class="hero-subtitle fade-in-up">Discover opportunities at companies that align with your values and ambitions.</p>
+        
+        <div class="search-bar fade-in-up">
+          <div class="search-input-group">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M13 13L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input type="text" placeholder="Job title, keywords, or company" id="searchInput">
+          </div>
+          <div class="search-divider"></div>
+          <div class="search-input-group">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M10 2C7.5 2 5 3.5 5 6C5 10 10 18 10 18C10 18 15 10 15 6C15 3.5 12.5 2 10 2Z" stroke="currentColor" stroke-width="2"/>
+              <circle cx="10" cy="6" r="2" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <input type="text" placeholder="City, state, or remote">
+          </div>
+          <button class="btn-search">Search Jobs</button>
+        </div>
+
+        <div class="quick-filters fade-in-up">
+          <span class="filter-label">Popular:</span>
+          <button class="quick-filter">Remote</button>
+          <button class="quick-filter">Full-Time</button>
+          <button class="quick-filter">Engineering</button>
+          <button class="quick-filter">Design</button>
+        </div>
+
+        <div class="hero-stats fade-in-up">
+          <div class="stat">
+            <div class="stat-number">12,847</div>
+            <div class="stat-label">Active Jobs</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">3,421</div>
+            <div class="stat-label">Companies</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">89%</div>
+            <div class="stat-label">Hired This Month</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Jobs -->
+  <section class="featured-jobs">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Opportunities</h2>
+        <a href="#all-jobs" class="view-all">View all jobs →</a>
+      </div>
+
+      <div class="jobs-grid">
+        <!-- Job Card 1 -->
+        <div class="job-card featured">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <span>TC</span>
+            </div>
+            <div class="job-meta">
+              <h3>Senior Product Designer</h3>
+              <div class="company-name">TechCorp Inc.</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">Remote</span>
+            <span class="tag">Senior Level</span>
+          </div>
+          <p class="job-description">Lead design initiatives for our flagship product, working with a talented team to create exceptional user experiences.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                Remote
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $140K - $180K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div class="job-card">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <span>GS</span>
+            </div>
+            <div class="job-meta">
+              <h3>Full Stack Engineer</h3>
+              <div class="company-name">GrowthStartup</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">On-site</span>
+            <span class="tag">Mid Level</span>
+          </div>
+          <p class="job-description">Build scalable web applications using React, Node.js, and PostgreSQL. Join a fast-growing team disrupting the fintech space.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                San Francisco, CA
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $110K - $150K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div class="job-card">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <span>DI</span>
+            </div>
+            <div class="job-meta">
+              <h3>Marketing Manager</h3>
+              <div class="company-name">DataInsights</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">Hybrid</span>
+            <span class="tag">Senior Level</span>
+          </div>
+          <p class="job-description">Drive growth through data-driven marketing strategies. Lead campaigns across digital channels and build a high-performing team.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                New York, NY
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $95K - $130K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 4 -->
+        <div class="job-card">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+              <span>CP</span>
+            </div>
+            <div class="job-meta">
+              <h3>UX Researcher</h3>
+              <div class="company-name">CreativePixel</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">Remote</span>
+            <span class="tag">Mid Level</span>
+          </div>
+          <p class="job-description">Conduct user research to inform product decisions. Design and execute studies, synthesize findings, and present insights.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                Remote
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $85K - $115K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 5 -->
+        <div class="job-card">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+              <span>NC</span>
+            </div>
+            <div class="job-meta">
+              <h3>DevOps Engineer</h3>
+              <div class="company-name">NexusCloud</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">Remote</span>
+            <span class="tag">Senior Level</span>
+          </div>
+          <p class="job-description">Build and maintain cloud infrastructure. Automate deployments, monitor systems, and ensure 99.9% uptime for critical services.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                Remote
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $130K - $170K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 6 -->
+        <div class="job-card">
+          <div class="job-header">
+            <div class="company-logo" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+              <span>AL</span>
+            </div>
+            <div class="job-meta">
+              <h3>Content Strategist</h3>
+              <div class="company-name">AdaptiveLabs</div>
+            </div>
+            <button class="btn-bookmark">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 3H15C15.5 3 16 3.5 16 4V17L10 13L4 17V4C4 3.5 4.5 3 5 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+          <div class="job-tags">
+            <span class="tag">Full-Time</span>
+            <span class="tag">Hybrid</span>
+            <span class="tag">Mid Level</span>
+          </div>
+          <p class="job-description">Develop content strategies that drive engagement. Create compelling narratives across blog, social, and email channels.</p>
+          <div class="job-footer">
+            <div class="job-details">
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2C5.5 2 3 3.5 3 6C3 10 8 14 8 14C8 14 13 10 13 6C13 3.5 10.5 2 8 2Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+                Austin, TX
+              </span>
+              <span class="detail">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="4" width="10" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3C6 2.5 6.5 2 7 2H9C9.5 2 10 2.5 10 3V4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                $70K - $95K
+              </span>
+            </div>
+            <button class="btn-apply">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>Browse by Category</h2>
+        <p>Explore opportunities across industries</p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="#" class="category-card">
+          <div class="category-icon">💻</div>
+          <h3>Engineering</h3>
+          <p>2,847 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">🎨</div>
+          <h3>Design</h3>
+          <p>1,423 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">📊</div>
+          <h3>Product</h3>
+          <p>987 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">📈</div>
+          <h3>Marketing</h3>
+          <p>1,156 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">💼</div>
+          <h3>Sales</h3>
+          <p>2,134 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">🔧</div>
+          <h3>Operations</h3>
+          <p>756 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">👥</div>
+          <h3>People & HR</h3>
+          <p>542 jobs</p>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon">💰</div>
+          <h3>Finance</h3>
+          <p>823 jobs</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-left">
+          <h2>Ready to take the next step?</h2>
+          <p>Upload your resume and let top companies find you. Get matched with opportunities that fit your skills and goals.</p>
+          <button class="btn-cta">Create Your Profile</button>
+        </div>
+        <div class="cta-right">
+          <div class="cta-stat">
+            <div class="cta-stat-number">2.5x</div>
+            <div class="cta-stat-label">Faster job search</div>
+          </div>
+          <div class="cta-stat">
+            <div class="cta-stat-number">94%</div>
+            <div class="cta-stat-label">Profile match rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect x="6" y="12" width="24" height="18" rx="2" stroke="#4A7C59" stroke-width="2"/>
+              <path d="M14 12V9C14 7 15 6 17 6H19C21 6 22 7 22 9V12" stroke="#4A7C59" stroke-width="2"/>
+              <circle cx="18" cy="21" r="2" fill="#E67E22"/>
+            </svg>
+            <span>CareerHub</span>
+          </div>
+          <p>Your next career move starts here. Discover opportunities at companies that value what you bring to the table.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>For Job Seekers</h4>
+            <a href="#">Browse Jobs</a>
+            <a href="#">Create Profile</a>
+            <a href="#">Career Advice</a>
+            <a href="#">Salary Guide</a>
+          </div>
+          <div class="footer-col">
+            <h4>For Employers</h4>
+            <a href="#">Post a Job</a>
+            <a href="#">Browse Candidates</a>
+            <a href="#">Pricing</a>
+            <a href="#">Resources</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CareerHub. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">IN</a>
+          <a href="#" aria-label="Twitter">X</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
